@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>沈璨 · 个人作品集与扩展经历 | AI 产品经理 &amp; 供应链策略</title>
+  <meta name="description" content="沈璨个人作品集网站，完整收录小红书、滴滴货运、顺丰航空、海尔日日顺产品与供应链实战案例、发明专利及学术竞赛成果。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="返回顶部">
+        <span class="brand-mark">SC</span>
+        <span class="brand-text">沈璨 <span class="brand-sub">/ Portfolio</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#cases">扩展经历</a>
+        <a href="#timeline">完整履历</a>
+        <a href="#achievements">专利与竞赛</a>
+        <a href="#profile">背景与技能</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="切换浅色或深色主题" title="切换主题">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="mailto:Johnsonshenxx@outlook.com" class="btn btn-primary btn-sm">联系我</a>
+        <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="打开菜单">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Drawer -->
+    <div class="mobile-nav" id="mobileNav">
+      <a href="#cases">扩展经历</a>
+      <a href="#timeline">完整履历</a>
+      <a href="#achievements">专利与竞赛</a>
+      <a href="#profile">背景与技能</a>
+      <a href="mailto:Johnsonshenxx@outlook.com">联系邮箱</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-badge">
+          <span class="pulse-dot"></span>
+          <span>扩展经历与项目作品集 · 简历主文档精选腾讯 / 字节两段 AI 产品经历</span>
+        </div>
+
+        <div class="hero-grid">
+          <div class="hero-main">
+            <h1 class="hero-title">
+              你好，我是<span class="accent-text">沈璨</span>。<br />
+              从供应链算法产品到 AI 应用落地。
+            </h1>
+            <p class="hero-desc">
+              南开大学管理科学与工程硕士（保研）、北京交通大学本科。主简历聚焦<strong>腾讯体育</strong>与<strong>字节跳动 TikTok Shop</strong> 两段 AI 产品经理实战；本网站作为扩展作品集，系统沉淀我在<strong>小红书、滴滴货运、顺丰航空、海尔日日顺</strong>的 4 段产品与供应链项目，以及发明专利、学术与竞赛成果。
+            </p>
+            <div class="hero-actions">
+              <a href="#cases" class="btn btn-primary">浏览 4 段实战案例</a>
+              <button class="btn btn-secondary" id="copyEmailBtn" data-email="Johnsonshenxx@outlook.com">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                <span>复制邮箱：Johnsonshenxx@outlook.com</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Compact Profile Card -->
+          <aside class="hero-card">
+            <div class="hero-card-header">
+              <div>
+                <div class="mono-label">CANDIDATE SNAPSHOT</div>
+                <div class="hero-card-name">沈璨 · Shen Can</div>
+              </div>
+              <span class="status-pill">AI PM / 策略产品</span>
+            </div>
+            <ul class="snapshot-list">
+              <li>
+                <span class="snapshot-k">教育背景</span>
+                <span class="snapshot-v">南开大学 硕士 · 北交大 本科</span>
+              </li>
+              <li>
+                <span class="snapshot-k">主简历聚焦</span>
+                <span class="snapshot-v">腾讯体育 · TikTok Shop（AI PM）</span>
+              </li>
+              <li>
+                <span class="snapshot-k">本页扩展</span>
+                <span class="snapshot-v">小红书 · 滴滴 · 顺丰 · 海尔</span>
+              </li>
+              <li>
+                <span class="snapshot-k">核心能力</span>
+                <span class="snapshot-v">策略建模 · Vibe Coding · 数据闭环</span>
+              </li>
+              <li>
+                <span class="snapshot-k">硬核沉淀</span>
+                <span class="snapshot-v">发明专利（一作）· SCI 二区论文</span>
+              </li>
+            </ul>
+          </aside>
+        </div>
+
+        <!-- Metrics Strip -->
+        <div class="metrics-strip">
+          <div class="metric-item">
+            <div class="metric-val">¥2亿+</div>
+            <div class="metric-label">招采全流程项目总金额</div>
+            <div class="metric-src">小红书 · 服务采购组</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-val">95%+</div>
+            <div class="metric-label">AI 快赔问题接起率</div>
+            <div class="metric-src">滴滴 · 货运事业部</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-val">+29% / -16%</div>
+            <div class="metric-label">多级仓时效提升 / 成本下降</div>
+            <div class="metric-src">海尔 · 日日顺供应链</div>
+          </div>
+          <div class="metric-item">
+            <div class="metric-val">CN118071253A</div>
+            <div class="metric-label">第一发明人国家发明专利</div>
+            <div class="metric-src">智能多级仓布货方法及系统</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Case Studies Section -->
+    <section class="section" id="cases">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="mono-label">EXTENDED EXPERIENCE ARCHIVE</div>
+            <h2 class="section-title">四段核心扩展经历 · 案例拆解</h2>
+            <p class="section-sub">覆盖物流策略建模、大模型自动理赔、航空枢纽流程优化与智能仓储系统产品化</p>
+          </div>
+
+          <div class="filter-tabs" role="tablist" aria-label="按能力方向筛选案例">
+            <button class="filter-tab active" data-filter="all" role="tab" aria-selected="true">全部 (4)</button>
+            <button class="filter-tab" data-filter="strategy" role="tab" aria-selected="false">策略与算法产品</button>
+            <button class="filter-tab" data-filter="ai" role="tab" aria-selected="false">AI 与自动化</button>
+            <button class="filter-tab" data-filter="ops" role="tab" aria-selected="false">流程与风控</button>
+          </div>
+        </div>
+
+        <div class="case-list">
+          <!-- Case 1: Xiaohongshu -->
+          <article class="case-card" data-categories="strategy ai ops">
+            <div class="case-top">
+              <div class="case-company-wrap">
+                <div class="company-badge badge-xhs">小红书</div>
+                <div>
+                  <h3 class="case-title">小红书 · 服务采购组 <span class="role-sep">|</span> 供应链管理</h3>
+                  <div class="case-meta">
+                    <span class="mono-date">2026.03 – 2026.07</span>
+                    <span>·</span>
+                    <span>物流分单建模 / 招投标管理 / Vibe Coding 工具提效</span>
+                  </div>
+                </div>
+              </div>
+              <div class="case-tags">
+                <span class="tag">Pareto 前沿建模</span>
+                <span class="tag">Vibe Coding</span>
+                <span class="tag">招采 ¥2亿+</span>
+              </div>
+            </div>
+
+            <p class="case-summary">
+              参与物流及服务采购全链路，主导 2026 年物流分单降本建模与内部应用工具搭建，同时支撑超两亿元工程招采与全国四大职场多品类合同落地。
+            </p>
+
+            <!-- Mini Visual Flow -->
+            <div class="flow-diagram">
+              <div class="flow-step">
+                <span class="flow-k">4 家承运商</span>
+                <span class="flow-v">顺丰 · 京东 · 中通 · 圆通</span>
+              </div>
+              <span class="flow-arrow">→</span>
+              <div class="flow-step">
+                <span class="flow-k">多目标约束建模</span>
+                <span class="flow-v">流量倾斜 · 价格击穿 · 保底</span>
+              </div>
+              <span class="flow-arrow">→</span>
+              <div class="flow-step">
+                <span class="flow-k">成本—质量前沿</span>
+                <span class="flow-v">首重 7.06 → 6.84 元 (-3.1%)</span>
+              </div>
+              <span class="flow-arrow">→</span>
+              <div class="flow-step highlight-step">
+                <span class="flow-k">Vibe Coding 沉淀</span>
+                <span class="flow-v">内部 Cowork 应用 + BI 看板</span>
+              </div>
+            </div>
+
+            <div class="case-kpi-row">
+              <div class="mini-kpi">
+                <span class="mini-kpi-num">-3.1%</span>
+                <span class="mini-kpi-desc">首重均价降至 6.84 元，单日降本数万元</span>
+              </div>
+              <div class="mini-kpi">
+                <span class="mini-kpi-num">¥2亿+</span>
+                <span class="mini-kpi-desc">Campus / Yatra 等工程招采总金额</span>
+              </div>
+              <div class="mini-kpi">
+                <span class="mini-kpi-num">40+ 份</span>
+                <span class="mini-kpi-desc">跨区合同全流程落地 &amp; 合同对比 Skill</span>
+              </div>
+            </div>
+
+            <div class="case-details">
+              <div class="detail-block">
+                <h4>01 · 物流分单策略建模与工具产品化</h4>
+                <p>制定小红书 2026 年物流分单策略，通过匹配通达系资源进一步降本。围绕顺丰、京东、中通、圆通 4 家供应商，综合省份单量、价格、取消率、2h 揽件及时率及万单客诉等指标规划建模。对标抖音价格，加入流量倾斜、价格击穿、年底绝对量保底等策略，输出不同步长成本—质量 Pareto 前沿；在保障质量指标达标及供应商绝对增量的约束下，测算大盘首重均价由 7.06 元降至 6.84 元（降幅约 3.1%），单日降本数万元，形成标准化体系。独立 Vibe Coding 前后端代码，搭建内部 Cowork 应用，沉淀可复用 SOP 并搭建 BI 看板。</p>
+              </div>
+              <div class="detail-block">
+                <h4>02 · 供应商寻源与招投标（总金额两亿余元）</h4>
+                <p>支持 Campus、Yatra 等工程项目采购，围绕项目管理、设计、造价咨询、工程总包等专项品类形成调研报告，独立寻源报价及入库；整理数十余家头部投标企业的商务与技术问题并分类去重，协调业务答疑、供应商述标及评分汇总，完成多项招采全流程工作。</p>
+              </div>
+              <div class="detail-block">
+                <h4>03 · 多品类采购支持与合同对比 Skill</h4>
+                <p>覆盖全国四大职场的物业及行政人员、零食及租赁等采购需求，核对跨区域报价及社保等成本变化，支持周期性采购续约；基于政府招拍挂信息开展市场调研支撑预算与选商。参与合同起草至归档全流程，草拟上海、北京职场 40 余项合同，并制作<strong>合同对比 Skill</strong>，可根据历史模板和具体问题自动反馈合同差异，显著提升合同迭代与内外部沟通效率。</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Case 2: Didi Freight -->
+          <article class="case-card" data-categories="ai ops">
+            <div class="case-top">
+              <div class="case-company-wrap">
+                <div class="company-badge badge-didi">滴滴</div>
+                <div>
+                  <h3 class="case-title">滴滴 · 货运事业部 <span class="role-sep">|</span> 产品经理</h3>
+                  <div class="case-meta">
+                    <span class="mono-date">2025.02 – 2025.06</span>
+                    <span>·</span>
+                    <span>AI 自动快赔 / 订单履约体验 / 货到付款风控垫付</span>
+                  </div>
+                </div>
+              </div>
+              <div class="case-tags">
+                <span class="tag">Qwen 大模型</span>
+                <span class="tag">AI 自动赔付</span>
+                <span class="tag">结算风控</span>
+              </div>
+            </div>
+
+            <p class="case-summary">
+              负责货运事业部核心产品设计与迭代，将大模型多模态审核引入售后快赔，同步优化订单履约提醒与货到付款自动垫付风控机制。
+            </p>
+
+            <div class="flow-diagram">
+              <div class="flow-step">
+                <span class="flow-k">客诉输入</span>
+                <span class="flow-v">破损图片 / 文本证据</span>
+              </div>
+              <span class="flow-arrow">→</span>
+              <div class="flow-step">
+                <span class="flow-k">Qwen 大模型审核</span>
+                <span class="flow-v">合规判定 + 意图识别</span>
+              </div>
+              <span class="flow-arrow">→</span>
+              <div class="flow-step">
+                <span class="flow-k">结构化输出</span>
+                <span class="flow-v">标准 JSON + 人工兜底</span>
+              </div>
+              <span class="flow-arrow">→</span>
+              <div class="flow-step highlight-step">
+                <span class="flow-k">财务侧打通</span>
+                <span class="flow-v">日均千单 · 40% 精准快赔</span>
+              </div>
+            </div>
+
+            <div class="case-kpi-row">
+              <div class="mini-kpi">
+                <span class="mini-kpi-num">95%+ / 40%</span>
+                <span class="mini-kpi-desc">AI 快赔问题接起率 / 精准赔付率（日均千余次）</span>
+              </div>
+              <div class="mini-kpi">
+                <span class="mini-kpi-num">+3%</span>
+                <span class="mini-kpi-desc">日均履约率提升，风险播报日均 1 万+ 次</span>
+              </div>
+              <div class="mini-kpi">
+                <span class="mini-kpi-num">¥70万+ / 0</span>
+                <span class="mini-kpi-desc">累计自动垫付，投诉减 2 万+，T0 风险零发生</span>
+              </div>
+            </div>
+
+            <div class="case-details">
+              <div class="detail-block">
+                <h4>01 · 后端 AI 快赔功能（接入 Qwen 大模型）</h4>
+                <p>在后端配置“AI 审核”与自动赔付流程，接入 Qwen 大模型实现反馈图像/文本自动识别，对客户上传的破损证据进行合规判定，设计意图识别与人工兜底策略，返回结构化 JSON 并打通财务侧自动赔付。日均处理量千余次，实现 95%+ 问题接起率与 40% 精准赔付率，有效缩短理赔时效并降低人工审核成本。</p>
+              </div>
+              <div class="detail-block">
+                <h4>02 · 用户端履约体验优化</h4>
+                <p>完善明确订单起始各环节场景节点，设计“订单未完成流程”触发逻辑与提醒交互，提升风险点召回与司机自查效率。上线后监控数据日均播报 1 万+ 次，带动日均履约率提升 3%，显著降低售后争议。</p>
+              </div>
+              <div class="detail-block">
+                <h4>03 · 货到付款垫付（结算与风控）</h4>
+                <p>上线“货到付款订单未到款自动垫付”能力，基于司机与乘客特征筛选符合风控规则的订单执行平台垫付。历史累计垫付 70 万+ 元，关联司机投诉减少 2 万余条，优化司机现金流与平台满意度，实现此类安全风险 T0 事件零发生。</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Case 3: SF Airlines -->
+          <article class="case-card" data-categories="ops">
+            <div class="case-top">
+              <div class="case-company-wrap">
+                <div class="company-badge badge-sf">顺丰</div>
+                <div>
+                  <h3 class="case-title">顺丰 · 航空运输部 <span class="role-sep">|</span> 产品经理</h3>
+                  <div class="case-meta">
+                    <span class="mono-date">2024.06 – 2024.08</span>
+                    <span>·</span>
+                    <span>华北航空枢纽安检优化 / 端到端数据闭环 / 培训体系</span>
+                  </div>
+                </div>
+              </div>
+              <div class="case-tags">
+                <span class="tag">端到端流程</span>
+                <span class="tag">前端触达优化</span>
+                <span class="tag">埋点复盘</span>
+              </div>
+            </div>
+
+            <p class="case-summary">
+              深度参与华北航空枢纽安检优化项目，围绕“降低退运率、缩短安检时长、提升一检通过率与合规度”四大核心目标推动前后端方案落地。
+            </p>
+
+            <div class="flow-diagram">
+              <div class="flow-step">
+                <span class="flow-k">寄件前置触达</span>
+                <span class="flow-v">APP / 小程序 + 网点大屏</span>
+              </div>
+              <span class="flow-arrow">→</span>
+              <div class="flow-step">
+                <span class="flow-k">收货与安检</span>
+                <span class="flow-v">在线考证 + 案例识图</span>
+              </div>
+              <span class="flow-arrow">→</span>
+              <div class="flow-step">
+                <span class="flow-k">复核与处置</span>
+                <span class="flow-v">放行 / 扣留标准化台账</span>
+              </div>
+              <span class="flow-arrow">→</span>
+              <div class="flow-step highlight-step">
+                <span class="flow-k">指标周度迭代</span>
+                <span class="flow-v">退运率 -2% · 考核 +13%</span>
+              </div>
+            </div>
+
+            <div class="case-kpi-row">
+              <div class="mini-kpi">
+                <span class="mini-kpi-num">-2%</span>
+                <span class="mini-kpi-desc">前端违禁品触发优化后，有效降低航空退运率</span>
+              </div>
+              <div class="mini-kpi">
+                <span class="mini-kpi-num">+13%</span>
+                <span class="mini-kpi-desc">在线考试/题库与案例培训后员工考核正确率提升</span>
+              </div>
+              <div class="mini-kpi">
+                <span class="mini-kpi-num">43%</span>
+                <span class="mini-kpi-desc">数据诊断定位未关注违禁品标识的核心用户痛点</span>
+              </div>
+            </div>
+
+            <div class="case-details">
+              <div class="detail-block">
+                <h4>01 · 前端用户违禁品提示优化</h4>
+                <p>通过数据分析发现 43% 用户并未注意违禁品标识且感知不明显。在小程序及 APP 新增并改进违禁品触发逻辑与提醒交互——用户选择对应寄件品类后自动弹出精准提醒，同步设计网点大屏循环播放寄件须知，上线后有效降低退运率 2%。</p>
+              </div>
+              <div class="detail-block">
+                <h4>02 · 安检培训体系与全链路数据闭环</h4>
+                <p>针对“一带一师徒制”培训质量参差不齐的痛点，设计规划在线考试/题库/取证流程，结合二次安检真实案例提升安检人员识图与实操能力，流程优化前后员工考试正确率上升 13%。同时梳理“收货—安检—复核—放行/扣留”全流程，建立问题台账与周度复盘机制，埋点跟踪退运率、一检通过率、异常复核时长等核心指标，持续反哺前端提示与识别阈值迭代。</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Case 4: Haier Goodaymart -->
+          <article class="case-card" data-categories="strategy">
+            <div class="case-top">
+              <div class="case-company-wrap">
+                <div class="company-badge badge-haier">海尔</div>
+                <div>
+                  <h3 class="case-title">海尔 · 日日顺供应链 <span class="role-sep">|</span> 产品经理</h3>
+                  <div class="case-meta">
+                    <span class="mono-date">2023.06 – 2023.11</span>
+                    <span>·</span>
+                    <span>智能多级仓布货优化系统 / 策略产品化 / 第一发明人专利</span>
+                  </div>
+                </div>
+              </div>
+              <div class="case-tags">
+                <span class="tag">MySQL 10w+</span>
+                <span class="tag">多目标优化</span>
+                <span class="tag">发明专利一作</span>
+              </div>
+            </div>
+
+            <p class="case-summary">
+              围绕仓储布货痛点为海尔设计多级仓布货优化方案与可配置决策系统，打通从需求预测到系统交付的完整闭环，并沉淀为国家发明专利。
+            </p>
+
+            <div class="flow-diagram">
+              <div class="flow-step">
+                <span class="flow-k">数据诊断</span>
+                <span class="flow-v">MySQL 10w+ 历史盘点</span>
+              </div>
+              <span class="flow-arrow">→</span>
+              <div class="flow-step">
+                <span class="flow-k">预测与分层</span>
+                <span class="flow-v">中短期预测 + FSN 分层</span>
+              </div>
+              <span class="flow-arrow">→</span>
+              <div class="flow-step">
+                <span class="flow-k">多目标选仓</span>
+                <span class="flow-v">区域覆盖 + 成本/时效优化</span>
+              </div>
+              <span class="flow-arrow">→</span>
+              <div class="flow-step highlight-step">
+                <span class="flow-k">产品化交付</span>
+                <span class="flow-v">可视化看板 · 时效 +29%</span>
+              </div>
+            </div>
+
+            <div class="case-kpi-row">
+              <div class="mini-kpi">
+                <span class="mini-kpi-num">+29%</span>
+                <span class="mini-kpi-desc">试运行方案整体履约时效提升</span>
+              </div>
+              <div class="mini-kpi">
+                <span class="mini-kpi-num">-16%</span>
+                <span class="mini-kpi-desc">多级仓综合履约成本下降</span>
+              </div>
+              <div class="mini-kpi">
+                <span class="mini-kpi-num">CN118071253A</span>
+                <span class="mini-kpi-desc">以第一发明人身份产出国家发明专利</span>
+              </div>
+            </div>
+
+            <div class="case-details">
+              <div class="detail-block">
+                <h4>01 · 多级仓布货优化与策略产品化</h4>
+                <p>针对仓库人工布货成本高、效率低的问题，使用 MySQL 分析 10w+ 历史数据盘点并确立指标口径，推动数据建模与策略产品化：构建“中短期需求预测 → 货品分层（FSN/补货周期）→ 区域聚合与覆盖规则 → 多目标选仓与布货优化”决策链路，将算法封装为可配置服务与可视化看板（支持阈值、权重、黑白名单在线调整）。完整推进交互原型、参数灰度、联调与上线验收，建立“策略—执行—监控—复盘”闭环。试运行实现整体时效提升 29%、履约成本下降 16%，获高管认可与项目启动资金支持，推进分区落地。</p>
+              </div>
+              <div class="detail-block">
+                <h4>02 · 发明专利沉淀（第一发明人）</h4>
+                <p>以第一发明人身份将项目方法论沉淀为<strong>《基于成本与时效双目标的智能多级仓布货方法及系统》</strong>发明专利，主导撰写专利请求书、权利要求书及说明书等全套材料，公开了一种多地分仓布货方法（专利公开号：<code>CN118071253A</code>）。</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Full Career Timeline Connector -->
+    <section class="section section-alt" id="timeline">
+      <div class="container">
+        <div class="section-header compact">
+          <div>
+            <div class="mono-label">CAREER CONTINUITY</div>
+            <h2 class="section-title">完整实习时间线（简历 + 本站）</h2>
+            <p class="section-sub">六段连续实战：从供应链与系统产品起步，向大模型应用与 AI 产品经理全面跃迁</p>
+          </div>
+        </div>
+
+        <div class="timeline-grid">
+          <div class="tl-item tl-resume">
+            <div class="tl-badge">简历主展示</div>
+            <div class="tl-date">2026.09 – 至今</div>
+            <div class="tl-org">腾讯 · 腾讯体育</div>
+            <div class="tl-role">AI 产品经理</div>
+            <p class="tl-note">AI 解说、AI 搜索与智能解读、金币商业化及核心体验迭代（详见简历）</p>
+          </div>
+          <div class="tl-item tl-resume">
+            <div class="tl-badge">简历主展示</div>
+            <div class="tl-date">2026.07 – 2026.09</div>
+            <div class="tl-org">字节跳动 · TikTok Shop 美区</div>
+            <div class="tl-role">AI 产品经理</div>
+            <p class="tl-note">商家 AI 物流服务助手二期、LLM 自动化评测与全量意图体系（详见简历）</p>
+          </div>
+          <a href="#cases" class="tl-item">
+            <div class="tl-badge tl-badge-site">本站详述</div>
+            <div class="tl-date">2026.03 – 2026.07</div>
+            <div class="tl-org">小红书 · 服务采购组</div>
+            <div class="tl-role">供应链管理</div>
+            <p class="tl-note">物流分单 Pareto 建模、Vibe Coding 应用、2 亿+ 招采</p>
+          </a>
+          <a href="#cases" class="tl-item">
+            <div class="tl-badge tl-badge-site">本站详述</div>
+            <div class="tl-date">2025.02 – 2025.06</div>
+            <div class="tl-org">滴滴 · 货运事业部</div>
+            <div class="tl-role">产品经理</div>
+            <p class="tl-note">Qwen 大模型 AI 快赔、履约提醒、货到付款自动垫付</p>
+          </a>
+          <a href="#cases" class="tl-item">
+            <div class="tl-badge tl-badge-site">本站详述</div>
+            <div class="tl-date">2024.06 – 2024.08</div>
+            <div class="tl-org">顺丰 · 航空运输部</div>
+            <div class="tl-role">产品经理</div>
+            <p class="tl-note">华北航空枢纽安检端到端优化、培训体系与埋点复盘</p>
+          </a>
+          <a href="#cases" class="tl-item">
+            <div class="tl-badge tl-badge-site">本站详述</div>
+            <div class="tl-date">2023.06 – 2023.11</div>
+            <div class="tl-org">海尔 · 日日顺供应链</div>
+            <div class="tl-role">产品经理</div>
+            <p class="tl-note">多级仓智能布货系统产品化、第一发明人发明专利</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Patent, Research & Competitions -->
+    <section class="section" id="achievements">
+      <div class="container">
+        <div class="section-header compact">
+          <div>
+            <div class="mono-label">IP · RESEARCH · COMPETITIONS</div>
+            <h2 class="section-title">专利、学术与竞赛荣誉</h2>
+          </div>
+        </div>
+
+        <div class="ach-grid">
+          <!-- Patent Highlight -->
+          <div class="ach-card ach-featured">
+            <div class="ach-type">国家发明专利 · 第一发明人</div>
+            <h3>《基于成本与时效双目标的智能多级仓布货方法及系统》</h3>
+            <p>沉淀自海尔日日顺供应链实战，公开了一种多地分仓布货优化方法，主导撰写请求书、权利要求书及说明书。</p>
+            <div class="patent-code">专利公开号：CN118071253A</div>
+          </div>
+
+          <!-- Academic & AI -->
+          <div class="ach-card">
+            <div class="ach-type">学术论文与 AI 实践</div>
+            <h3>SCI 二区算法论文 &amp; Vibe Coding 实战</h3>
+            <p>发表一篇 SCI 二区算法论文；熟练运用 Claude、Codex、Antigravity 等前沿 AI 工具，具备独立前后端 Vibe Coding 与内部效率应用搭建能力。</p>
+            <div class="inline-chips">
+              <span class="chip">SCI 二区</span>
+              <span class="chip">Claude / Codex</span>
+              <span class="chip">Antigravity</span>
+            </div>
+          </div>
+
+          <!-- Competitions -->
+          <div class="ach-card ach-wide">
+            <div class="ach-type">竞赛实践与学术荣誉</div>
+            <div class="awards-grid">
+              <div class="award-row">
+                <span class="award-rank gold">国家级金奖</span>
+                <span class="award-name">第八届海尔日日顺物流创客训练营</span>
+              </div>
+              <div class="award-row">
+                <span class="award-rank gold">国际级一等奖</span>
+                <span class="award-name">第四十届美国大学生数学建模竞赛（MCM/ICM）</span>
+              </div>
+              <div class="award-row">
+                <span class="award-rank silver">省级一等奖</span>
+                <span class="award-name">第十四届全国大学生市场调查与分析大赛</span>
+              </div>
+              <div class="award-row">
+                <span class="award-rank silver">银奖</span>
+                <span class="award-name">第十四届“挑战杯”大学生创新创业大赛</span>
+              </div>
+            </div>
+            <div class="honors-line">
+              <strong>学会与奖学金：</strong>中国物流学会会员、中国物流学会助理特约研究员、中国系统工程学会会员、学业优秀奖学金（三次）等。
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Skills -->
+    <section class="section section-alt" id="profile">
+      <div class="container">
+        <div class="section-header compact">
+          <div>
+            <div class="mono-label">EDUCATION &amp; TOOLKIT</div>
+            <h2 class="section-title">教育背景与技能栈</h2>
+          </div>
+        </div>
+
+        <div class="profile-grid">
+          <div class="panel">
+            <h3 class="panel-title">教育背景</h3>
+            <div class="edu-list">
+              <div class="edu-item">
+                <div class="edu-head">
+                  <strong>南开大学</strong>
+                  <span class="mono-date">2025.07 – 2028.07</span>
+                </div>
+                <div class="edu-sub">管理科学与工程 · 硕士（保研）</div>
+              </div>
+              <div class="edu-item">
+                <div class="edu-head">
+                  <strong>北京交通大学</strong>
+                  <span class="mono-date">2021.09 – 2025.07</span>
+                </div>
+                <div class="edu-sub">管理科学与工程 · 本科</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h3 class="panel-title">技能与语言能力</h3>
+            <div class="skill-groups">
+              <div class="skill-group">
+                <span class="skill-cat">AI 与开发</span>
+                <div class="inline-chips">
+                  <span class="chip">Claude</span>
+                  <span class="chip">Codex</span>
+                  <span class="chip">Antigravity</span>
+                  <span class="chip">Vibe Coding</span>
+                  <span class="chip">Python</span>
+                </div>
+              </div>
+              <div class="skill-group">
+                <span class="skill-cat">数据与仿真</span>
+                <div class="inline-chips">
+                  <span class="chip">SQL</span>
+                  <span class="chip">Tableau</span>
+                  <span class="chip">Flexsim</span>
+                  <span class="chip">Excel</span>
+                </div>
+              </div>
+              <div class="skill-group">
+                <span class="skill-cat">产品与语言</span>
+                <div class="inline-chips">
+                  <span class="chip">Axure</span>
+                  <span class="chip">PS / PR</span>
+                  <span class="chip">雅思 7.0</span>
+                  <span class="chip">CET-4 / CET-6</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <div class="footer-brand">沈璨 · Shen Can</div>
+        <div class="footer-note">Static Portfolio powered by GitHub Pages · 简历主文档聚焦腾讯体育 &amp; TikTok Shop AI PM</div>
+      </div>
+      <div class="footer-links">
+        <a href="mailto:Johnsonshenxx@outlook.com">Johnsonshenxx@outlook.com</a>
+        <a href="#top">回到顶部 ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

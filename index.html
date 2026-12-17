@@ -231,6 +231,98 @@
                 <p>覆盖全国四大职场的物业及行政人员、零食及租赁等采购需求，核对跨区域报价及社保等成本变化，支持周期性采购续约；基于政府招拍挂信息开展市场调研支撑预算与选商。参与合同起草至归档全流程，草拟上海、北京职场 40 余项合同，并制作<strong>合同对比 Skill</strong>，可根据历史模板和具体问题自动反馈合同差异，显著提升合同迭代与内外部沟通效率。</p>
               </div>
             </div>
+
+            <!-- Xiaohongshu Visual Showcase: Charts & Strategy Table -->
+            <div class="case-visuals">
+              <div class="visuals-header">
+                <div>
+                  <span class="mono-label">PROJECT ARTIFACTS &amp; DATA MODELS</span>
+                  <h4 class="visuals-title">2026 逆向物流分单策略 · 核心图表与方案对比</h4>
+                </div>
+                <span class="visuals-hint">点击任意图表可放大查看</span>
+              </div>
+
+              <div class="chart-grid">
+                <figure class="chart-card" data-lightbox="xhs-impossible-triangle.png" data-caption="上门取件场景中「消费者 · 店铺 · 物流公司」不可能三角与三大行业模式拆解">
+                  <div class="chart-frame">
+                    <img src="xhs-impossible-triangle.png" alt="逆向物流不可能三角与场景对比" loading="lazy" />
+                  </div>
+                  <figcaption>
+                    <strong>业务抽象：不可能三角与场景拆解</strong>
+                    <span>拆解消费者体验、店铺运费险成本与物流商利润三方博弈，明确从场景 1 向最优平衡点演进路径。</span>
+                  </figcaption>
+                </figure>
+
+                <figure class="chart-card" data-lightbox="xhs-pareto-frontier.png" data-caption="综合质量分 vs 大盘成本帕累托最优前沿（5% 步长，9261 个枚举方案中 6175 个五条件达标）">
+                  <div class="chart-frame">
+                    <img src="xhs-pareto-frontier.png" alt="综合质量分帕累托最优前沿图" loading="lazy" />
+                  </div>
+                  <figcaption>
+                    <strong>算法建模：成本—质量 Pareto 最优前沿</strong>
+                    <span>以 5% 步长遍历 9,261 组方案，在 ≤6.95 元成本线与五项约束内锁定最优策略解（蓝星标注）。</span>
+                  </figcaption>
+                </figure>
+
+                <figure class="chart-card" data-lightbox="xhs-volume-comparison.png" data-caption="大盘分单量结构对比（现状 vs 实际方案）：中通承接增量，顺丰/京东按年底 53w 规模保绝对增量">
+                  <div class="chart-frame">
+                    <img src="xhs-volume-comparison.png" alt="大盘分单量对比柱状图" loading="lazy" />
+                  </div>
+                  <figcaption>
+                    <strong>大盘结果：四家承运商日均分单结构对比</strong>
+                    <span>中通日均由 1.82 万增至 8.50 万承接核心增量；顺丰/京东结构收缩但在年底 53 万规模下仍保绝对增量。</span>
+                  </figcaption>
+                </figure>
+
+                <figure class="chart-card" data-lightbox="xhs-top10-allocation.png" data-caption="Top 10 核心省份路线分配比对比（现状 vs 优化后）：按省份单量分层配置双供 / 单供 / 兜底">
+                  <div class="chart-frame">
+                    <img src="xhs-top10-allocation.png" alt="Top 10 省份路线分配比对比图" loading="lazy" />
+                  </div>
+                  <figcaption>
+                    <strong>省级落地：Top 10 省份分单占比演变</strong>
+                    <span>依据各省单量规模实行分层供给（&gt;1w 双供竞争、5k–1w 单供保密度、&lt;5k 顺丰/京东兜底）。</span>
+                  </figcaption>
+                </figure>
+              </div>
+
+              <!-- Strategy Comparison Table -->
+              <div class="table-wrap">
+                <div class="table-caption">三种分单方案横向测算对比（成本与质量双约束校验）</div>
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>分单方案</th>
+                      <th>核心逻辑</th>
+                      <th>合同口径均价</th>
+                      <th>取较低价口径</th>
+                      <th>质量约束校验</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td><strong>现有分单 x</strong></td>
+                      <td>26 年 1–3 月实际结构，顺丰/京东占比高、通达系 ~10%</td>
+                      <td class="mono-cell">7.13 元</td>
+                      <td class="mono-cell">7.06 元</td>
+                      <td><span class="status-dot status-ok">绿灯（均价偏高）</span></td>
+                    </tr>
+                    <tr>
+                      <td><strong>抖音逻辑 y</strong></td>
+                      <td>价格 + 质量 50:50 综合打分排序，激进压缩自营份额</td>
+                      <td class="mono-cell">7.00 元</td>
+                      <td class="mono-cell">6.94 元</td>
+                      <td><span class="status-dot status-warn">红灯（密度不足）</span></td>
+                    </tr>
+                    <tr class="row-highlight">
+                      <td><strong>最优分单 z ✓</strong></td>
+                      <td>四项战术约束（激励/惩罚/绝对量保底）内可行域最优解</td>
+                      <td class="mono-cell"><strong>6.77 元</strong></td>
+                      <td class="mono-cell"><strong>6.74 元</strong></td>
+                      <td><span class="status-dot status-ok">绿灯（降本最优）</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
           </article>
 
           <!-- Case 2: Didi Freight -->
@@ -662,6 +754,15 @@
       </div>
     </div>
   </footer>
+
+  <!-- Lightbox Modal for Charts -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-label="图表放大预览">
+    <button class="lightbox-close" id="lightboxClose" aria-label="关闭预览">&times;</button>
+    <div class="lightbox-body">
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
 
   <!-- Toast notification -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>

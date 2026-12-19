@@ -702,23 +702,53 @@ a.focus-card-ext:hover {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  padding: 6px 12px;
-  border-radius: 9px;
-  border: 1px solid var(--border-strong);
-  background: var(--bg-alt);
-  color: var(--text);
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1.5px solid var(--accent);
+  background: var(--accent);
+  color: #ffffff;
   font-family: inherit;
   font-size: 0.82rem;
   font-weight: 600;
   cursor: pointer;
   white-space: nowrap;
+  box-shadow: 0 3px 10px color-mix(in srgb, var(--accent) 32%, transparent);
   transition: all 0.16s ease;
 }
 
+[data-theme="dark"] .case-toggle-btn {
+  background: var(--accent);
+  color: #0b0d12;
+  border-color: var(--accent);
+}
+
 .case-toggle-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 5px 14px color-mix(in srgb, var(--accent) 44%, transparent);
+  filter: brightness(1.06);
+}
+
+.case-card:not(.collapsed) .case-toggle-btn {
+  background: var(--accent-soft);
+  color: var(--accent);
+  border-color: var(--accent-border);
+  box-shadow: none;
+}
+
+#toggleAllBtn {
   border-color: var(--accent-border);
   background: var(--accent-soft);
   color: var(--accent);
+}
+
+#toggleAllBtn:hover {
+  background: var(--accent);
+  color: #ffffff;
+  border-color: var(--accent);
+}
+
+[data-theme="dark"] #toggleAllBtn:hover {
+  color: #0b0d12;
 }
 
 .toggle-chevron {

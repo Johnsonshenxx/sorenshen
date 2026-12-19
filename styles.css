@@ -319,6 +319,63 @@ code {
   gap: 12px;
 }
 
+/* Prominent Two-Track Focus Cards under Hero Actions */
+.hero-focus-grid {
+  margin-top: 22px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  max-width: 640px;
+}
+
+.focus-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 15px 17px;
+  border-radius: var(--radius-md);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+  transition: border-color 0.16s ease, transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.focus-card-primary {
+  border-color: var(--accent-border);
+  background: linear-gradient(135deg, color-mix(in srgb, var(--accent-soft) 75%, var(--surface)), var(--surface));
+}
+
+a.focus-card-ext:hover {
+  border-color: var(--accent-border);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.focus-card-k {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--accent);
+}
+
+.focus-card-ext .focus-card-k {
+  color: var(--green);
+}
+
+.focus-card-v {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--text);
+  line-height: 1.35;
+}
+
+.focus-card-sub {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
 /* Snapshot Card */
 .hero-card {
   background: var(--surface);
@@ -1509,7 +1566,8 @@ a.tl-item:hover {
   .timeline-grid,
   .ach-grid,
   .awards-grid,
-  .chart-grid {
+  .chart-grid,
+  .hero-focus-grid {
     grid-template-columns: 1fr;
   }
 

@@ -64,7 +64,7 @@
   }
 
   copyEmailBtn?.addEventListener('click', async () => {
-    const email = copyEmailBtn.getAttribute('data-email') || 'Johnsonshenxx@outlook.com';
+    const email = copyEmailBtn.getAttribute('data-email') || 'Sorenshenxx@outlook.com';
     try {
       await navigator.clipboard.writeText(email);
       showToast('已复制邮箱：' + email);

@@ -80,7 +80,61 @@
       showToast('已复制邮箱：' + email);
     }
   });
-  // 5. Lightbox for case study charts
+  // 5. Collapsible case study cards (default collapsed)
+  const toggleAllBtn = document.getElementById('toggleAllBtn');
+
+  function setCardExpanded(card, expanded) {
+    card.classList.toggle('collapsed', !expanded);
+    const btn = card.querySelector('.case-toggle-btn');
+    const label = card.querySelector('.toggle-label');
+    if (btn) btn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+    if (label) label.textContent = expanded ? '收起详情' : '展开详情';
+    updateToggleAllLabel();
+  }
+
+  function updateToggleAllLabel() {
+    if (!toggleAllBtn) return;
+    const visibleCards = Array.from(caseCards).filter((c) => !c.classList.contains('hidden'));
+    const allExpanded = visibleCards.length > 0 && visibleCards.every((c) => !c.classList.contains('collapsed'));
+    toggleAllBtn.textContent = allExpanded ? '全部收起 ↑' : '全部展开 ↓';
+  }
+
+  caseCards.forEach((card) => {
+    const top = card.querySelector('.case-top');
+    const btn = card.querySelector('.case-toggle-btn');
+
+    btn?.addEventListener('click', (e) => {
+      e.stopPropagation();
+      setCardExpanded(card, card.classList.contains('collapsed'));
+    });
+
+    top?.addEventListener('click', () => {
+      setCardExpanded(card, card.classList.contains('collapsed'));
+    });
+  });
+
+  toggleAllBtn?.addEventListener('click', () => {
+    const visibleCards = Array.from(caseCards).filter((c) => !c.classList.contains('hidden'));
+    const anyCollapsed = visibleCards.some((c) => c.classList.contains('collapsed'));
+    visibleCards.forEach((c) => setCardExpanded(c, anyCollapsed));
+  });
+
+  // Timeline click auto-expands target case card
+  document.querySelectorAll('[data-open-case]').forEach((link) => {
+    link.addEventListener('click', () => {
+      const targetId = link.getAttribute('data-open-case');
+      const targetCard = targetId ? document.getElementById(targetId) : null;
+      if (targetCard) {
+        // Ensure filter doesn't hide the target card
+        if (targetCard.classList.contains('hidden')) {
+          document.querySelector('.filter-tab[data-filter="all"]')?.click();
+        }
+        setCardExpanded(targetCard, true);
+      }
+    });
+  });
+
+  // 6. Lightbox for case study charts
   const lightbox = document.getElementById('lightbox');
   const lightboxImg = document.getElementById('lightboxImg');
   const lightboxCaption = document.getElementById('lightboxCaption');

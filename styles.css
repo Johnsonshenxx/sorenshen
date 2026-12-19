@@ -464,6 +464,13 @@ code {
   font-size: 0.96rem;
 }
 
+.section-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
 /* Filter Tabs */
 .filter-tabs {
   display: inline-flex;
@@ -529,6 +536,61 @@ code {
   gap: 16px;
   flex-wrap: wrap;
   margin-bottom: 14px;
+  cursor: pointer;
+}
+
+.case-top-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.case-toggle-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 9px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-alt);
+  color: var(--text);
+  font-family: inherit;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.16s ease;
+}
+
+.case-toggle-btn:hover {
+  border-color: var(--accent-border);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.toggle-chevron {
+  width: 15px;
+  height: 15px;
+  transition: transform 0.2s ease;
+}
+
+.case-card:not(.collapsed) .toggle-chevron {
+  transform: rotate(180deg);
+}
+
+.case-card.collapsed .case-body {
+  display: none;
+}
+
+.case-card.collapsed .case-kpi-row {
+  margin-bottom: 0;
+}
+
+.case-body {
+  margin-top: 18px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border);
 }
 
 .case-company-wrap {
@@ -1220,6 +1282,11 @@ a.tl-item:hover {
 .award-rank.silver {
   background: var(--accent-soft);
   color: var(--accent);
+}
+
+.award-rank.bronze {
+  background: var(--green-soft);
+  color: var(--green);
 }
 
 .award-name {

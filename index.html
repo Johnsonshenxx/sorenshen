@@ -145,17 +145,20 @@
             <p class="section-sub">覆盖物流策略建模、大模型自动理赔、航空枢纽流程优化，以及国家发明专利沉淀的智能多级仓布货系统</p>
           </div>
 
-          <div class="filter-tabs" role="tablist" aria-label="按能力方向筛选案例">
-            <button class="filter-tab active" data-filter="all" role="tab" aria-selected="true">全部 (4)</button>
-            <button class="filter-tab" data-filter="strategy" role="tab" aria-selected="false">策略与算法产品</button>
-            <button class="filter-tab" data-filter="ai" role="tab" aria-selected="false">AI 与自动化</button>
-            <button class="filter-tab" data-filter="ops" role="tab" aria-selected="false">流程与风控</button>
+          <div class="section-controls">
+            <div class="filter-tabs" role="tablist" aria-label="按能力方向筛选案例">
+              <button class="filter-tab active" data-filter="all" role="tab" aria-selected="true">全部 (4)</button>
+              <button class="filter-tab" data-filter="strategy" role="tab" aria-selected="false">策略与算法产品</button>
+              <button class="filter-tab" data-filter="ai" role="tab" aria-selected="false">AI 与自动化</button>
+              <button class="filter-tab" data-filter="ops" role="tab" aria-selected="false">流程与风控</button>
+            </div>
+            <button class="btn btn-secondary btn-sm" id="toggleAllBtn" type="button">全部展开 ↓</button>
           </div>
         </div>
 
         <div class="case-list">
           <!-- Case 1: Xiaohongshu -->
-          <article class="case-card" data-categories="strategy ai ops">
+          <article class="case-card collapsed" id="case-xhs" data-categories="strategy ai ops">
             <div class="case-top">
               <div class="case-company-wrap">
                 <div class="company-badge company-logo">
@@ -170,39 +173,22 @@
                   </div>
                 </div>
               </div>
-              <div class="case-tags">
-                <span class="tag">Pareto 前沿建模</span>
-                <span class="tag">Vibe Coding</span>
-                <span class="tag">招采 ¥2亿+</span>
+              <div class="case-top-right">
+                <div class="case-tags">
+                  <span class="tag">Pareto 前沿建模</span>
+                  <span class="tag">Vibe Coding</span>
+                  <span class="tag">招采 ¥2亿+</span>
+                </div>
+                <button class="case-toggle-btn" type="button" aria-expanded="false">
+                  <span class="toggle-label">展开详情</span>
+                  <svg class="toggle-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                </button>
               </div>
             </div>
 
             <p class="case-summary">
               参与物流及服务采购全链路，主导 2026 年物流分单降本建模与内部应用工具搭建，同时支撑超两亿元工程招采与全国四大职场多品类合同落地。
             </p>
-
-            <!-- Mini Visual Flow -->
-            <div class="flow-diagram">
-              <div class="flow-step">
-                <span class="flow-k">4 家承运商</span>
-                <span class="flow-v">顺丰 · 京东 · 中通 · 圆通</span>
-              </div>
-              <span class="flow-arrow">→</span>
-              <div class="flow-step">
-                <span class="flow-k">多目标约束建模</span>
-                <span class="flow-v">流量倾斜 · 价格击穿 · 保底</span>
-              </div>
-              <span class="flow-arrow">→</span>
-              <div class="flow-step">
-                <span class="flow-k">成本—质量前沿</span>
-                <span class="flow-v">首重 7.06 → 6.84 元 (-3.1%)</span>
-              </div>
-              <span class="flow-arrow">→</span>
-              <div class="flow-step highlight-step">
-                <span class="flow-k">Vibe Coding 沉淀</span>
-                <span class="flow-v">内部 Cowork 应用 + BI 看板</span>
-              </div>
-            </div>
 
             <div class="case-kpi-row">
               <div class="mini-kpi">
@@ -218,6 +204,30 @@
                 <span class="mini-kpi-desc">跨区合同全流程落地 &amp; 合同对比 Skill</span>
               </div>
             </div>
+
+            <div class="case-body">
+              <!-- Mini Visual Flow -->
+              <div class="flow-diagram">
+                <div class="flow-step">
+                  <span class="flow-k">4 家承运商</span>
+                  <span class="flow-v">顺丰 · 京东 · 中通 · 圆通</span>
+                </div>
+                <span class="flow-arrow">→</span>
+                <div class="flow-step">
+                  <span class="flow-k">多目标约束建模</span>
+                  <span class="flow-v">流量倾斜 · 价格击穿 · 保底</span>
+                </div>
+                <span class="flow-arrow">→</span>
+                <div class="flow-step">
+                  <span class="flow-k">成本—质量前沿</span>
+                  <span class="flow-v">首重 7.06 → 6.84 元 (-3.1%)</span>
+                </div>
+                <span class="flow-arrow">→</span>
+                <div class="flow-step highlight-step">
+                  <span class="flow-k">Vibe Coding 沉淀</span>
+                  <span class="flow-v">内部 Cowork 应用 + BI 看板</span>
+                </div>
+              </div>
 
             <div class="case-details">
               <div class="detail-block">
@@ -325,10 +335,11 @@
                 </table>
               </div>
             </div>
+            </div>
           </article>
 
           <!-- Case 2: Didi Freight -->
-          <article class="case-card" data-categories="ai ops">
+          <article class="case-card collapsed" id="case-didi" data-categories="ai ops">
             <div class="case-top">
               <div class="case-company-wrap">
                 <div class="company-badge company-logo">
@@ -343,38 +354,22 @@
                   </div>
                 </div>
               </div>
-              <div class="case-tags">
-                <span class="tag">Qwen 大模型</span>
-                <span class="tag">AI 自动赔付</span>
-                <span class="tag">结算风控</span>
+              <div class="case-top-right">
+                <div class="case-tags">
+                  <span class="tag">Qwen 大模型</span>
+                  <span class="tag">AI 自动赔付</span>
+                  <span class="tag">结算风控</span>
+                </div>
+                <button class="case-toggle-btn" type="button" aria-expanded="false">
+                  <span class="toggle-label">展开详情</span>
+                  <svg class="toggle-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                </button>
               </div>
             </div>
 
             <p class="case-summary">
               负责货运事业部核心产品设计与迭代，将大模型多模态审核引入售后快赔，同步优化订单履约提醒与货到付款自动垫付风控机制。
             </p>
-
-            <div class="flow-diagram">
-              <div class="flow-step">
-                <span class="flow-k">客诉输入</span>
-                <span class="flow-v">破损图片 / 文本证据</span>
-              </div>
-              <span class="flow-arrow">→</span>
-              <div class="flow-step">
-                <span class="flow-k">Qwen 大模型审核</span>
-                <span class="flow-v">合规判定 + 意图识别</span>
-              </div>
-              <span class="flow-arrow">→</span>
-              <div class="flow-step">
-                <span class="flow-k">结构化输出</span>
-                <span class="flow-v">标准 JSON + 人工兜底</span>
-              </div>
-              <span class="flow-arrow">→</span>
-              <div class="flow-step highlight-step">
-                <span class="flow-k">财务侧打通</span>
-                <span class="flow-v">日均千单 · 40% 精准快赔</span>
-              </div>
-            </div>
 
             <div class="case-kpi-row">
               <div class="mini-kpi">
@@ -391,6 +386,29 @@
               </div>
             </div>
 
+            <div class="case-body">
+              <div class="flow-diagram">
+                <div class="flow-step">
+                  <span class="flow-k">客诉输入</span>
+                  <span class="flow-v">破损图片 / 文本证据</span>
+                </div>
+                <span class="flow-arrow">→</span>
+                <div class="flow-step">
+                  <span class="flow-k">Qwen 大模型审核</span>
+                  <span class="flow-v">合规判定 + 意图识别</span>
+                </div>
+                <span class="flow-arrow">→</span>
+                <div class="flow-step">
+                  <span class="flow-k">结构化输出</span>
+                  <span class="flow-v">标准 JSON + 人工兜底</span>
+                </div>
+                <span class="flow-arrow">→</span>
+                <div class="flow-step highlight-step">
+                  <span class="flow-k">财务侧打通</span>
+                  <span class="flow-v">日均千单 · 40% 精准快赔</span>
+                </div>
+              </div>
+
             <div class="case-details">
               <div class="detail-block">
                 <h4>01 · 后端 AI 快赔功能（接入 Qwen 大模型）</h4>
@@ -405,10 +423,11 @@
                 <p>上线“货到付款订单未到款自动垫付”能力，基于司机与乘客特征筛选符合风控规则的订单执行平台垫付。历史累计垫付 70 万+ 元，关联司机投诉减少 2 万余条，优化司机现金流与平台满意度，实现此类安全风险 T0 事件零发生。</p>
               </div>
             </div>
+            </div>
           </article>
 
           <!-- Case 3: SF Airlines -->
-          <article class="case-card" data-categories="ops">
+          <article class="case-card collapsed" id="case-sf" data-categories="ops">
             <div class="case-top">
               <div class="case-company-wrap">
                 <div class="company-badge company-logo">
@@ -423,38 +442,22 @@
                   </div>
                 </div>
               </div>
-              <div class="case-tags">
-                <span class="tag">端到端流程</span>
-                <span class="tag">前端触达优化</span>
-                <span class="tag">埋点复盘</span>
+              <div class="case-top-right">
+                <div class="case-tags">
+                  <span class="tag">端到端流程</span>
+                  <span class="tag">前端触达优化</span>
+                  <span class="tag">埋点复盘</span>
+                </div>
+                <button class="case-toggle-btn" type="button" aria-expanded="false">
+                  <span class="toggle-label">展开详情</span>
+                  <svg class="toggle-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                </button>
               </div>
             </div>
 
             <p class="case-summary">
               深度参与华北航空枢纽安检优化项目，围绕“降低退运率、缩短安检时长、提升一检通过率与合规度”四大核心目标推动前后端方案落地。
             </p>
-
-            <div class="flow-diagram">
-              <div class="flow-step">
-                <span class="flow-k">寄件前置触达</span>
-                <span class="flow-v">APP / 小程序 + 网点大屏</span>
-              </div>
-              <span class="flow-arrow">→</span>
-              <div class="flow-step">
-                <span class="flow-k">收货与安检</span>
-                <span class="flow-v">在线考证 + 案例识图</span>
-              </div>
-              <span class="flow-arrow">→</span>
-              <div class="flow-step">
-                <span class="flow-k">复核与处置</span>
-                <span class="flow-v">放行 / 扣留标准化台账</span>
-              </div>
-              <span class="flow-arrow">→</span>
-              <div class="flow-step highlight-step">
-                <span class="flow-k">指标周度迭代</span>
-                <span class="flow-v">退运率 -2% · 考核 +13%</span>
-              </div>
-            </div>
 
             <div class="case-kpi-row">
               <div class="mini-kpi">
@@ -470,6 +473,29 @@
                 <span class="mini-kpi-desc">数据诊断定位未关注违禁品标识的核心用户痛点</span>
               </div>
             </div>
+
+            <div class="case-body">
+              <div class="flow-diagram">
+                <div class="flow-step">
+                  <span class="flow-k">寄件前置触达</span>
+                  <span class="flow-v">APP / 小程序 + 网点大屏</span>
+                </div>
+                <span class="flow-arrow">→</span>
+                <div class="flow-step">
+                  <span class="flow-k">收货与安检</span>
+                  <span class="flow-v">在线考证 + 案例识图</span>
+                </div>
+                <span class="flow-arrow">→</span>
+                <div class="flow-step">
+                  <span class="flow-k">复核与处置</span>
+                  <span class="flow-v">放行 / 扣留标准化台账</span>
+                </div>
+                <span class="flow-arrow">→</span>
+                <div class="flow-step highlight-step">
+                  <span class="flow-k">指标周度迭代</span>
+                  <span class="flow-v">退运率 -2% · 考核 +13%</span>
+                </div>
+              </div>
 
             <div class="case-details">
               <div class="detail-block">
@@ -563,10 +589,11 @@
                 </table>
               </div>
             </div>
+            </div>
           </article>
 
           <!-- Case 4: Haier Goodaymart (Project & Patent Experience) -->
-          <article class="case-card case-patent" data-categories="strategy">
+          <article class="case-card case-patent collapsed" id="case-haier" data-categories="strategy">
             <div class="case-top">
               <div class="case-company-wrap">
                 <div class="company-badge company-logo">
@@ -581,50 +608,22 @@
                   </div>
                 </div>
               </div>
-              <div class="case-tags">
-                <span class="tag tag-patent">发明专利 CN118071253A</span>
-                <span class="tag">国家级金奖</span>
-                <span class="tag">LSTM + NSGA-II</span>
+              <div class="case-top-right">
+                <div class="case-tags">
+                  <span class="tag tag-patent">发明专利 CN118071253A</span>
+                  <span class="tag">国家级金奖</span>
+                  <span class="tag">LSTM + NSGA-II</span>
+                </div>
+                <button class="case-toggle-btn" type="button" aria-expanded="false">
+                  <span class="toggle-label">展开详情</span>
+                  <svg class="toggle-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg>
+                </button>
               </div>
             </div>
 
             <p class="case-summary">
               依托海尔日日顺供应链真实业务数据与多级仓网场景开展的产学研创新项目，设计从需求预测、FSN 动态分层到多目标选仓布货的端到端算法与「数智绘」可视化决策平台，最终以<strong>核心发明人（学生第一发明人）</strong>身份沉淀为国家发明专利。
             </p>
-
-            <!-- Patent Spotlight Banner -->
-            <div class="patent-spotlight">
-              <div class="patent-spot-head">
-                <span class="patent-pill">国家知识产权局发明专利申请公布</span>
-                <span class="mono-date">公布号：CN 118071253 A · 公布日：2024.05.24</span>
-              </div>
-              <div class="patent-spot-title">《一种多地分仓布货方法》</div>
-              <p class="patent-spot-desc">
-                <strong>核心发明人（企业导师后学生第一发明人）</strong>，主导核心算法建模、目标函数与约束推导，以及专利请求书、权利要求书（10 项权利要求）与 15 页说明书撰写。针对电商大促（时效优先）与日常销售（成本优先）诉求冲突的行业痛点，提出<strong>可调节 FSN 分类阈值 + 加权时效拐点选仓 + 成本/时效双目标 NSGA-II 优化</strong>方法，实现按需输出多套分仓布货面积推荐方案。
-              </p>
-            </div>
-
-            <div class="flow-diagram">
-              <div class="flow-step">
-                <span class="flow-k">需求预测</span>
-                <span class="flow-v">MySQL 10w+ · LSTM-Attention</span>
-              </div>
-              <span class="flow-arrow">→</span>
-              <div class="flow-step">
-                <span class="flow-k">动态分层</span>
-                <span class="flow-v">可调阈值 FSN 商品分类</span>
-              </div>
-              <span class="flow-arrow">→</span>
-              <div class="flow-step">
-                <span class="flow-k">双目标求解</span>
-                <span class="flow-v">拐点选仓 + NSGA-II 遗传算法</span>
-              </div>
-              <span class="flow-arrow">→</span>
-              <div class="flow-step highlight-step">
-                <span class="flow-k">专利与系统交付</span>
-                <span class="flow-v">「数智绘」平台 · CN118071253A</span>
-              </div>
-            </div>
 
             <div class="case-kpi-row">
               <div class="mini-kpi">
@@ -640,6 +639,41 @@
                 <span class="mini-kpi-desc">第八届海尔日日顺物流创客训练营金奖，获企业项目资金支持</span>
               </div>
             </div>
+
+            <div class="case-body">
+              <!-- Patent Spotlight Banner -->
+              <div class="patent-spotlight">
+                <div class="patent-spot-head">
+                  <span class="patent-pill">国家知识产权局发明专利申请公布</span>
+                  <span class="mono-date">公布号：CN 118071253 A · 公布日：2024.05.24</span>
+                </div>
+                <div class="patent-spot-title">《一种多地分仓布货方法》</div>
+                <p class="patent-spot-desc">
+                  <strong>核心发明人（企业导师后学生第一发明人）</strong>，主导核心算法建模、目标函数与约束推导，以及专利请求书、权利要求书（10 项权利要求）与 15 页说明书撰写。针对电商大促（时效优先）与日常销售（成本优先）诉求冲突的行业痛点，提出<strong>可调节 FSN 分类阈值 + 加权时效拐点选仓 + 成本/时效双目标 NSGA-II 优化</strong>方法，实现按需输出多套分仓布货面积推荐方案。
+                </p>
+              </div>
+
+              <div class="flow-diagram">
+                <div class="flow-step">
+                  <span class="flow-k">需求预测</span>
+                  <span class="flow-v">MySQL 10w+ · LSTM-Attention</span>
+                </div>
+                <span class="flow-arrow">→</span>
+                <div class="flow-step">
+                  <span class="flow-k">动态分层</span>
+                  <span class="flow-v">可调阈值 FSN 商品分类</span>
+                </div>
+                <span class="flow-arrow">→</span>
+                <div class="flow-step">
+                  <span class="flow-k">双目标求解</span>
+                  <span class="flow-v">拐点选仓 + NSGA-II 遗传算法</span>
+                </div>
+                <span class="flow-arrow">→</span>
+                <div class="flow-step highlight-step">
+                  <span class="flow-k">专利与系统交付</span>
+                  <span class="flow-v">「数智绘」平台 · CN118071253A</span>
+                </div>
+              </div>
 
             <div class="case-details">
               <div class="detail-block">
@@ -716,6 +750,7 @@
                 </figure>
               </div>
             </div>
+            </div>
           </article>
         </div>
       </div>
@@ -747,28 +782,28 @@
             <div class="tl-role">AI 产品经理</div>
             <p class="tl-note">商家 AI 物流服务助手二期、LLM 自动化评测与全量意图体系（详见简历）</p>
           </div>
-          <a href="#cases" class="tl-item">
+          <a href="#case-xhs" class="tl-item" data-open-case="case-xhs">
             <div class="tl-badge tl-badge-site">本站详述</div>
             <div class="tl-date">2026.03 – 2026.07</div>
             <div class="tl-org">小红书 · 服务采购组</div>
             <div class="tl-role">供应链管理</div>
             <p class="tl-note">物流分单 Pareto 建模、Vibe Coding 应用、2 亿+ 招采</p>
           </a>
-          <a href="#cases" class="tl-item">
+          <a href="#case-didi" class="tl-item" data-open-case="case-didi">
             <div class="tl-badge tl-badge-site">本站详述</div>
             <div class="tl-date">2025.02 – 2025.06</div>
             <div class="tl-org">滴滴 · 货运事业部</div>
             <div class="tl-role">产品经理</div>
             <p class="tl-note">Qwen 大模型 AI 快赔、履约提醒、货到付款自动垫付</p>
           </a>
-          <a href="#cases" class="tl-item">
+          <a href="#case-sf" class="tl-item" data-open-case="case-sf">
             <div class="tl-badge tl-badge-site">本站详述</div>
             <div class="tl-date">2024.06 – 2024.08</div>
             <div class="tl-org">顺丰 · 航空运输部</div>
             <div class="tl-role">产品经理</div>
             <p class="tl-note">华北航空枢纽安检端到端优化、培训体系与埋点复盘</p>
           </a>
-          <a href="#cases" class="tl-item">
+          <a href="#case-haier" class="tl-item" data-open-case="case-haier">
             <div class="tl-badge tl-badge-project">项目经历 · 专利</div>
             <div class="tl-date">2023.06 – 2023.11</div>
             <div class="tl-org">海尔日日顺 · 创客训练营</div>
@@ -812,23 +847,39 @@
 
           <!-- Competitions -->
           <div class="ach-card ach-wide">
-            <div class="ach-type">竞赛实践与学术荣誉</div>
+            <div class="ach-type">竞赛实践与学术荣誉（完整收录 8 项）</div>
             <div class="awards-grid">
               <div class="award-row">
                 <span class="award-rank gold">国家级金奖</span>
-                <span class="award-name">第八届海尔日日顺物流创客训练营</span>
+                <span class="award-name">第八届日日顺物流创客训练营</span>
               </div>
               <div class="award-row">
                 <span class="award-rank gold">国际级一等奖</span>
                 <span class="award-name">第四十届美国大学生数学建模竞赛（MCM/ICM）</span>
               </div>
               <div class="award-row">
+                <span class="award-rank gold">创业启动资金</span>
+                <span class="award-name">中国物流学会产学研创业启动资金</span>
+              </div>
+              <div class="award-row">
                 <span class="award-rank silver">省级一等奖</span>
                 <span class="award-name">第十四届全国大学生市场调查与分析大赛</span>
               </div>
               <div class="award-row">
-                <span class="award-rank silver">银奖</span>
-                <span class="award-name">第十四届“挑战杯”大学生创新创业大赛</span>
+                <span class="award-rank bronze">校级一等奖</span>
+                <span class="award-name">大学生节能减排社会实践与科技竞赛</span>
+              </div>
+              <div class="award-row">
+                <span class="award-rank bronze">校级银奖</span>
+                <span class="award-name">“挑战杯”大学生创业计划大赛</span>
+              </div>
+              <div class="award-row">
+                <span class="award-rank bronze">校级二等奖</span>
+                <span class="award-name">第八届全国大学生物流设计大赛</span>
+              </div>
+              <div class="award-row">
+                <span class="award-rank bronze">校级二等奖</span>
+                <span class="award-name">全国大学生统计建模大赛</span>
               </div>
             </div>
             <div class="honors-line">

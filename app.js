@@ -164,4 +164,35 @@
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') closeLightbox();
   });
+  // 7. Playable Vibe Coding Game Modal (lazy-loads bbti-game.html on open)
+  const gameModal = document.getElementById('gameModal');
+  const gameIframe = document.getElementById('gameIframe');
+  const openGameModalBtn = document.getElementById('openGameModalBtn');
+  const gameModalClose = document.getElementById('gameModalClose');
+
+  function openGameModal() {
+    if (!gameModal || !gameIframe) return;
+    if (!gameIframe.getAttribute('src') || gameIframe.getAttribute('src') === 'about:blank') {
+      gameIframe.setAttribute('src', 'bbti-game.html');
+    }
+    gameModal.classList.add('open');
+    gameModal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeGameModal() {
+    if (!gameModal) return;
+    gameModal.classList.remove('open');
+    gameModal.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+  }
+
+  openGameModalBtn?.addEventListener('click', openGameModal);
+  gameModalClose?.addEventListener('click', closeGameModal);
+  gameModal?.addEventListener('click', (e) => {
+    if (e.target === gameModal) closeGameModal();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeGameModal();
+  });
 })();

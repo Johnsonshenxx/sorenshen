@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261219b" />
+  <link rel="stylesheet" href="styles.css?v=20261221" />
 </head>
 <body>
   <!-- Top Navigation -->
@@ -20,6 +20,7 @@
       </a>
 
       <nav class="nav-links" aria-label="主导航">
+        <a href="#vibe-demo">在线试玩</a>
         <a href="#cases">扩展经历</a>
         <a href="#timeline">完整履历</a>
         <a href="#achievements">专利与竞赛</a>
@@ -40,6 +41,7 @@
 
     <!-- Mobile Drawer -->
     <div class="mobile-nav" id="mobileNav">
+      <a href="#vibe-demo">在线试玩</a>
       <a href="#cases">扩展经历</a>
       <a href="#timeline">完整履历</a>
       <a href="#achievements">专利与竞赛</a>
@@ -164,6 +166,34 @@
             <div class="metric-val">CN118071253A</div>
             <div class="metric-label">国家发明专利（一作）</div>
             <div class="metric-src">一种多地分仓布货方法</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vibe Coding Playable Demo Spotlight -->
+    <section class="vibe-section" id="vibe-demo">
+      <div class="container">
+        <div class="vibe-card">
+          <div class="vibe-left">
+            <div class="vibe-badges">
+              <div class="vibe-logo">
+                <img src="logo-tencent-video.jpg" alt="腾讯视频" />
+              </div>
+              <span class="vibe-pill">VIBE CODING · LIVE DEMO</span>
+              <span class="vibe-sub-pill">腾讯实习 · 互动 H5 原型</span>
+            </div>
+            <h2 class="vibe-title">《本命球星 · BBTI 趣味人格测试》在线试玩</h2>
+            <p class="vibe-desc">
+              腾讯实习期间通过 <strong>Vibe Coding</strong> 独立打造的轻量化体育互动小游戏：融合 NBA 球星人格维度、情景测试题库与分享结果页，用于验证商业化互动玩法与年轻用户增长转化（无需下载，网页内可直接点击体验）。
+            </p>
+          </div>
+          <div class="vibe-actions">
+            <button class="btn btn-play" id="openGameModalBtn" type="button">
+              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+              <span>立即在线试玩</span>
+            </button>
+            <a href="bbti-game.html" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">新窗口全屏打开 ↗</a>
           </div>
         </div>
       </div>
@@ -1025,9 +1055,28 @@
     </div>
   </div>
 
+  <!-- Playable Vibe Coding Game Modal -->
+  <div class="game-modal" id="gameModal" aria-hidden="true" role="dialog" aria-label="本命球星 BBTI 在线试玩">
+    <div class="game-modal-dialog">
+      <div class="game-modal-header">
+        <div class="game-modal-title-wrap">
+          <span class="vibe-pill">LIVE DEMO</span>
+          <strong>本命球星 · BBTI 趣味人格测试</strong>
+        </div>
+        <div class="game-modal-actions">
+          <a href="bbti-game.html" target="_blank" rel="noopener" class="game-ext-link">新窗口打开 ↗</a>
+          <button class="game-modal-close" id="gameModalClose" type="button" aria-label="关闭试玩窗口">&times;</button>
+        </div>
+      </div>
+      <div class="game-modal-frame-wrap">
+        <iframe id="gameIframe" title="本命球星 BBTI 小游戏试玩" src="about:blank" loading="lazy"></iframe>
+      </div>
+    </div>
+  </div>
+
   <!-- Toast notification -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="app.js?v=20261219"></script>
+  <script src="app.js?v=20261221"></script>
 </body>
 </html>

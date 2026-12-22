@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=20261221" />
+  <link rel="stylesheet" href="styles.css?v=20261222" />
 </head>
 <body>
   <!-- Top Navigation -->
@@ -171,29 +171,59 @@
       </div>
     </section>
 
-    <!-- Vibe Coding Playable Demo Spotlight -->
+    <!-- Vibe Coding Playable Demo & Prototype Spotlight -->
     <section class="vibe-section" id="vibe-demo">
       <div class="container">
-        <div class="vibe-card">
-          <div class="vibe-left">
-            <div class="vibe-badges">
-              <div class="vibe-logo">
-                <img src="logo-tencent-video.jpg" alt="腾讯视频" />
+        <div class="vibe-stack">
+          <div class="vibe-card">
+            <div class="vibe-left">
+              <div class="vibe-badges">
+                <div class="vibe-logo">
+                  <img src="logo-tencent-video.jpg" alt="腾讯视频" />
+                </div>
+                <span class="vibe-pill">VIBE CODING · LIVE DEMO</span>
+                <span class="vibe-sub-pill">腾讯实习 · 互动 H5 原型</span>
               </div>
-              <span class="vibe-pill">VIBE CODING · LIVE DEMO</span>
-              <span class="vibe-sub-pill">腾讯实习 · 互动 H5 原型</span>
+              <h2 class="vibe-title">《本命球星 · BBTI 趣味人格测试》在线试玩</h2>
+              <p class="vibe-desc">
+                腾讯实习期间通过 <strong>Vibe Coding</strong> 独立打造的轻量化体育互动小游戏：融合 NBA 球星人格维度、情景测试题库与分享结果页，用于验证商业化互动玩法与年轻用户增长转化（无需下载，网页内可直接点击体验）。
+              </p>
             </div>
-            <h2 class="vibe-title">《本命球星 · BBTI 趣味人格测试》在线试玩</h2>
-            <p class="vibe-desc">
-              腾讯实习期间通过 <strong>Vibe Coding</strong> 独立打造的轻量化体育互动小游戏：融合 NBA 球星人格维度、情景测试题库与分享结果页，用于验证商业化互动玩法与年轻用户增长转化（无需下载，网页内可直接点击体验）。
-            </p>
+            <div class="vibe-actions">
+              <button class="btn btn-play" id="openGameModalBtn" type="button">
+                <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+                <span>立即在线试玩</span>
+              </button>
+              <a href="bbti-game.html" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">新窗口全屏打开 ↗</a>
+            </div>
           </div>
-          <div class="vibe-actions">
-            <button class="btn btn-play" id="openGameModalBtn" type="button">
-              <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="6 4 20 12 6 20 6 4"/></svg>
-              <span>立即在线试玩</span>
-            </button>
-            <a href="bbti-game.html" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">新窗口全屏打开 ↗</a>
+
+          <div class="vibe-card vibe-card-proto" id="tencent-quiz-proto">
+            <div class="vibe-left">
+              <div class="vibe-badges">
+                <div class="vibe-logo">
+                  <img src="logo-tencent-video.jpg" alt="腾讯视频" />
+                </div>
+                <span class="vibe-pill vibe-pill-proto">PRODUCT PROTOTYPE · 0→1</span>
+                <span class="vibe-sub-pill">腾讯实习 · 金币商业化竞猜中心</span>
+              </div>
+              <h2 class="vibe-title">《腾讯体育 · “万物皆可猜”金币竞猜中心》高保真交互原型</h2>
+              <p class="vibe-desc">
+                针对休赛日金币消耗波动痛点，对标 <strong>Polymarket</strong> 规划“先扩题材降门槛、后引交易做深化”两步升级路径，独立输出首页一级竞猜中心全套高保真交互原型：覆盖 <strong>体育/影视/科技多元盘口</strong>、<strong>概率走势</strong>、<strong>品牌定制与资讯联动导流</strong>、<strong>赛事细分竞猜</strong>及 <strong>盈亏榜/战绩海报裂变</strong> 全链路。
+              </p>
+            </div>
+            <div class="proto-right">
+              <figure class="proto-thumb" data-lightbox="tencent-quiz-prototype.jpg" data-caption="腾讯体育「金币竞猜中心」0→1 全套高保真交互原型：涵盖品牌定制专区（小程序导流/资讯联动）、多元热点盘口、赛事细分与奖池明细、盈亏榜及战绩分享裂变">
+                <img src="tencent-quiz-prototype.jpg" alt="腾讯体育金币竞猜中心全套高保真交互原型" loading="lazy" />
+                <span class="proto-thumb-badge">点击放大预览</span>
+              </figure>
+              <div class="vibe-actions">
+                <button class="btn btn-play" type="button" data-lightbox="tencent-quiz-prototype.jpg" data-caption="腾讯体育「金币竞猜中心」0→1 全套高保真交互原型：涵盖品牌定制专区（小程序导流/资讯联动）、多元热点盘口、赛事细分与奖池明细、盈亏榜及战绩分享裂变">
+                  <span>放大查看原型</span>
+                </button>
+                <a href="tencent-quiz-prototype.jpg" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">新窗口查看高清原图 ↗</a>
+              </div>
+            </div>
           </div>
         </div>
       </div>

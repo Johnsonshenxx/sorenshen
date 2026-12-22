@@ -134,32 +134,70 @@
     });
   });
 
-  // 6. Lightbox for case study charts
+  // 6. Lightbox for case study charts & high-res prototypes (with zoom & scroll pan)
   const lightbox = document.getElementById('lightbox');
+  const lightboxStage = document.getElementById('lightboxStage');
   const lightboxImg = document.getElementById('lightboxImg');
   const lightboxCaption = document.getElementById('lightboxCaption');
   const lightboxClose = document.getElementById('lightboxClose');
+  const lbZoomIn = document.getElementById('lbZoomIn');
+  const lbZoomOut = document.getElementById('lbZoomOut');
+  const lbZoomReset = document.getElementById('lbZoomReset');
+  const lbZoomVal = document.getElementById('lbZoomVal');
+  const lbOpenRaw = document.getElementById('lbOpenRaw');
+
+  let lbScale = 1; // 1 = fit screen, >1 = zoomed width multiplier
+
+  function applyLightboxZoom(scale) {
+    lbScale = Math.max(1, Math.min(4.5, scale));
+    if (!lightboxStage || !lightboxImg) return;
+    if (lbScale <= 1.01) {
+      lbScale = 1;
+      lightboxStage.classList.remove('zoomed');
+      lightboxImg.style.width = '';
+      if (lbZoomVal) lbZoomVal.textContent = '适应屏幕';
+    } else {
+      lightboxStage.classList.add('zoomed');
+      lightboxImg.style.width = Math.round(lbScale * 100) + '%';
+      if (lbZoomVal) lbZoomVal.textContent = Math.round(lbScale * 100) + '%';
+    }
+  }
 
   function closeLightbox() {
     if (!lightbox) return;
     lightbox.classList.remove('open');
     lightbox.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    applyLightboxZoom(1);
   }
 
   document.querySelectorAll('[data-lightbox]').forEach((card) => {
     card.addEventListener('click', () => {
       if (!lightbox || !lightboxImg || !lightboxCaption) return;
-      lightboxImg.src = card.getAttribute('data-lightbox') || '';
+      const src = card.getAttribute('data-lightbox') || '';
+      lightboxImg.src = src;
       lightboxImg.alt = card.querySelector('img')?.alt || '';
       lightboxCaption.textContent = card.getAttribute('data-caption') || '';
+      if (lbOpenRaw) lbOpenRaw.setAttribute('href', src);
+      applyLightboxZoom(1);
       lightbox.classList.add('open');
       lightbox.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
     });
   });
 
+  lightboxImg?.addEventListener('click', (e) => {
+    e.stopPropagation();
+    applyLightboxZoom(lbScale === 1 ? 2.4 : 1);
+  });
+
+  lbZoomIn?.addEventListener('click', () => applyLightboxZoom(lbScale === 1 ? 1.8 : lbScale + 0.6));
+  lbZoomOut?.addEventListener('click', () => applyLightboxZoom(lbScale - 0.6));
+  lbZoomReset?.addEventListener('click', () => applyLightboxZoom(1));
+
   lightboxClose?.addEventListener('click', closeLightbox);
-  lightbox?.addEventListener('click', (e) => {
-    if (e.target === lightbox) closeLightbox();
+  lightboxStage?.addEventListener('click', (e) => {
+    if (e.target === lightboxStage) closeLightbox();
   });
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') closeLightbox();
